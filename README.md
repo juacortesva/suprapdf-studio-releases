@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/juacortesva/suprapdf-studio-releases/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Release-v1.1.0%20Onyx-22C55E?style=for-the-badge&logo=windows" alt="Release" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License MIT" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-blue?style=for-the-badge" alt="License GNU AGPL-3.0-only" /></a>
     <a href="https://github.com/juacortesva/suprapdf-studio-releases/releases"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows11" alt="Platform" /></a>
     <a href="https://github.com/juacortesva/suprapdf-studio-releases"><img src="https://img.shields.io/badge/Privacy-100%25%20Offline%20%2F%20Air--Gapped-10B981?style=for-the-badge" alt="Offline" /></a>
   </p>
@@ -14,6 +14,8 @@
 ---
 
 Repositorio oficial y portal público de distribución de binarios certificados de **SupraPDF Studio**, la suite integral de productividad documental para Windows diseñada para la soberanía absoluta de datos y ejecución local desacoplada.
+
+> **Código fuente y alcance de este repositorio:** El código fuente oficial de SupraPDF Studio se encuentra en [**juacortesva/SupraPDF_Studio**](https://github.com/juacortesva/SupraPDF_Studio) bajo licencia **GNU AGPL-3.0-only**. Este repositorio (`suprapdf-studio-releases`) se utiliza exclusivamente para la publicación de releases oficiales, paquetes portables `.zip`, sumas de verificación (checksums) e [Issues](https://github.com/juacortesva/suprapdf-studio-releases/issues).
 
 ---
 
@@ -63,7 +65,7 @@ Para verificar la integridad criptográfica y autenticidad de los archivos desca
 
 ## 🛡️ Compromiso de Privacidad Absoluta (100% Offline / Air-Gapped)
 
-- **Cero Telemetría y Cero Nube:** SupraPDF Studio no transmite datos, métricas ni telemetría a servidores remotos.
+- **Ejecución Offline y Privacidad:** La aplicación funciona completamente offline sin transmitir documentos ni telemetría de uso a servidores remotos. Únicamente el instalador de Windows envía un evento anónimo de instalación (`installer_completed`, sin PII).
 - **Procesamiento Exclusivo en CPU/RAM Local:** Todas las operaciones (NLU, compresión, extracción, criptografía y renderizado) se procesan estrictamente en la memoria del dispositivo.
 - **Aislamiento Seguro:** Totalmente apto para operar en redes cerradas, entornos corporativos restringidos y estaciones de trabajo desconectadas (*Air-Gapped*).
 
@@ -71,4 +73,4 @@ Para verificar la integridad criptográfica y autenticidad de los archivos desca
 
 ## 📄 Licencia
 
-Este software se distribuye bajo la licencia [MIT](LICENSE) (o consulte en [Open Source Initiative](https://opensource.org/licenses/MIT)). Copyright © 2026 Juan David Cortés Vaca.
+SupraPDF Studio se distribuye bajo la licencia **GNU AGPL-3.0-only** ([LICENSE](LICENSE) · [GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.txt)). El código fuente está disponible en [juacortesva/SupraPDF_Studio](https://github.com/juacortesva/SupraPDF_Studio). Copyright © 2026 Juan David Cortés Vaca.
