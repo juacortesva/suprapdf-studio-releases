@@ -19,7 +19,7 @@ Repositorio oficial y portal público de distribución de binarios certificados 
 
 ---
 
-## 📥 Descargas Oficiales — Versión 1.1.2 "Onyx" (2026)
+## 📥 Descargas Oficiales — Versión 1.1.2 "Onyx" (12/2026)
 
 | Formato de Distribución | Tamaño | Arquitectura | Enlace de Descarga Directa |
 | :--- | :--- | :--- | :--- |
